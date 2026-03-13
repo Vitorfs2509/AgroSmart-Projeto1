@@ -1,0 +1,34 @@
+Projeto: AgroSmart - Fase 1
+
+Descrição:
+Protótipo de visão computacional aplicado ao agronegócio para classificar folhas como saudáveis ou doentes a partir de imagens.
+
+Tecnologias utilizadas:
+- Python
+- Streamlit
+- Pandas
+- Pillow
+- NumPy
+
+Funcionalidades:
+- Upload de imagens
+- Exibição da imagem enviada
+- Classificação automática
+- Exportação dos resultados em CSV
+- Histórico de classificações
+- Download do arquivo CSV
+
+Estrutura de pastas:
+- app/: código-fonte principal
+- exportacoes/: arquivos CSV gerados pelo sistema
+- imagens_teste/: imagens usadas nos testes
+- relatorio/: documentos da atividade
+- video/: materiais do vídeo ou link da apresentação
+
+Como executar:
+1. Ativar o ambiente virtual
+2. Instalar as dependências com pip install -r requirements.txt
+3. Rodar o projeto com streamlit run app/app.py
+
+Objetivo acadêmico:
+Demonstrar a aplicação de conceitos básicos de visão computacional e análise de imagens no contexto do agronegócio.
